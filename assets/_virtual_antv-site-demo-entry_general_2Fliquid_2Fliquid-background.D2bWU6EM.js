@@ -1,0 +1,1 @@
+import{t}from"./src.BhufEYs1.js";var e=new t({container:`container`,autoFit:!0});e.options({type:`liquid`,data:.3,style:{backgroundFill:`pink`}}),e.render();

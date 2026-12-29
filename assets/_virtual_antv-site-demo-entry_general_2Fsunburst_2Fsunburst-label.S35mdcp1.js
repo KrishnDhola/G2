@@ -1,0 +1,1 @@
+import{t}from"./esm.vqF7a0Jc.js";import{i,n,u as r}from"./src.BhufEYs1.js";var e=new(i(n,{...r(),...t()}))({container:`container`,autoFit:!0});e.options({type:`sunburst`,data:{type:`fetch`,value:`https://gw.alipayobjects.com/os/antvdemo/assets/data/sunburst.json`},encode:{value:`sum`},labels:[{text:`name`,transform:[{type:`overflowHide`}]}]}),e.render();
